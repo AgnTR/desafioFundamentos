@@ -1,0 +1,14 @@
+C:\projetos\desafioFundamentos\bin\Debug\net10.0\desafioFundamentos.exe
+C:\projetos\desafioFundamentos\bin\Debug\net10.0\desafioFundamentos.deps.json
+C:\projetos\desafioFundamentos\bin\Debug\net10.0\desafioFundamentos.runtimeconfig.json
+C:\projetos\desafioFundamentos\bin\Debug\net10.0\desafioFundamentos.dll
+C:\projetos\desafioFundamentos\bin\Debug\net10.0\desafioFundamentos.pdb
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.AssemblyInfoInputs.cache
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.AssemblyInfo.cs
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.csproj.CoreCompileInputs.cache
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.dll
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\refint\desafioFundamentos.dll
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.pdb
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.genruntimeconfig.cache
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\ref\desafioFundamentos.dll
