@@ -12,3 +12,4 @@ C:\projetos\desafioFundamentos\obj\Debug\net10.0\refint\desafioFundamentos.dll
 C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.pdb
 C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.genruntimeconfig.cache
 C:\projetos\desafioFundamentos\obj\Debug\net10.0\ref\desafioFundamentos.dll
+C:\projetos\desafioFundamentos\obj\Debug\net10.0\desafioFundamentos.sourcelink.json
